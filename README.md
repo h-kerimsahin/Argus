@@ -8,24 +8,24 @@
 
 <!-- languages:start · node scripts/lang-bar.mjs -->
 <p align="center">
-  <a href="../README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-CN-inactive-dark.svg"><img src="../docs/images/languages/zh-CN-inactive-light.svg" alt="简体中文" height="32"></picture></a>
-  <a href="README.zh-TW.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-TW-inactive-dark.svg"><img src="../docs/images/languages/zh-TW-inactive-light.svg" alt="繁體中文" height="32"></picture></a>
-  <a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/en-inactive-dark.svg"><img src="../docs/images/languages/en-inactive-light.svg" alt="English" height="32"></picture></a>
-  <a href="README.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/es-inactive-dark.svg"><img src="../docs/images/languages/es-inactive-light.svg" alt="Español" height="32"></picture></a>
-  <a href="README.de.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/de-inactive-dark.svg"><img src="../docs/images/languages/de-inactive-light.svg" alt="Deutsch" height="32"></picture></a>
-  <a href="README.ja.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ja-inactive-dark.svg"><img src="../docs/images/languages/ja-inactive-light.svg" alt="日本語" height="32"></picture></a>
-  <a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ko-inactive-dark.svg"><img src="../docs/images/languages/ko-inactive-light.svg" alt="한국어" height="32"></picture></a>
+  <a href="../README.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-CN-inactive-dark.svg"><img src="docs/images/languages/zh-CN-inactive-light.svg" alt="简体中文" height="32"></picture></a>
+  <a href="README.zh-TW.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/zh-TW-inactive-dark.svg"><img src="docs/images/languages/zh-TW-inactive-light.svg" alt="繁體中文" height="32"></picture></a>
+  <a href="README.en.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/en-inactive-dark.svg"><img src="docs/images/languages/en-inactive-light.svg" alt="English" height="32"></picture></a>
+  <a href="README.es.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/es-inactive-dark.svg"><img src="docs/images/languages/es-inactive-light.svg" alt="Español" height="32"></picture></a>
+  <a href="README.de.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/de-inactive-dark.svg"><img src="docs/images/languages/de-inactive-light.svg" alt="Deutsch" height="32"></picture></a>
+  <a href="README.ja.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ja-inactive-dark.svg"><img src="docs/images/languages/ja-inactive-light.svg" alt="日本語" height="32"></picture></a>
+  <a href="README.ko.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ko-inactive-dark.svg"><img src="docs/images/languages/ko-inactive-light.svg" alt="한국어" height="32"></picture></a>
   <br>
-  <a href="README.fr.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/languages/fr-inactive-dark.svg"><img src="../docs/images/languages/fr-inactive-light.svg" alt="Français" height="32"></picture></a>
-  <a href="README.ru.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/languages/ru-inactive-dark.svg"><img src="../docs/images/languages/ru-inactive-light.svg" alt="Русский" height="32"></picture></a>
-  <a href="#argus"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/languages/tr-active-dark.svg"><img src="../docs/images/languages/tr-active-light.svg" alt="Türkçe" height="32"></picture></a>
-  <a href="README.pt-BR.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/languages/pt-BR-inactive-dark.svg"><img src="../docs/images/languages/pt-BR-inactive-light.svg" alt="Português (Brasil)" height="32"></picture></a>
-  <a href="README.uk.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/languages/uk-inactive-dark.svg"><img src="../docs/images/languages/uk-inactive-light.svg" alt="Українська" height="32"></picture></a>
-  <a href="README.ar.md"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/languages/ar-inactive-dark.svg"><img src="../docs/images/languages/ar-inactive-light.svg" alt="العربية" height="32"></picture></a>
+  <a href="README.fr.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/fr-inactive-dark.svg"><img src="docs/images/languages/fr-inactive-light.svg" alt="Français" height="32"></picture></a>
+  <a href="README.ru.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ru-inactive-dark.svg"><img src="docs/images/languages/ru-inactive-light.svg" alt="Русский" height="32"></picture></a>
+  <a href="#argus"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/tr-active-dark.svg"><img src="docs/images/languages/tr-active-light.svg" alt="Türkçe" height="32"></picture></a>
+  <a href="README.pt-BR.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/pt-BR-inactive-dark.svg"><img src="docs/images/languages/pt-BR-inactive-light.svg" alt="Português (Brasil)" height="32"></picture></a>
+  <a href="README.uk.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/uk-inactive-dark.svg"><img src="docs/images/languages/uk-inactive-light.svg" alt="Українська" height="32"></picture></a>
+  <a href="README.ar.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/languages/ar-inactive-dark.svg"><img src="docs/images/languages/ar-inactive-light.svg" alt="العربية" height="32"></picture></a>
 </p>
 <!-- languages:end -->
 
-<a href="https://argustask.com/tr/"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/website/tr-dark.svg"><img src="../docs/images/website/tr-light.svg" alt="Web sitesi ve canlı demo"></picture></a>
+<a href="https://argustask.com/tr/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/website/tr-dark.svg"><img src="docs/images/website/tr-light.svg" alt="Web sitesi ve canlı demo"></picture></a>
 
 [![Son sürüm](https://img.shields.io/github/v/release/Ray-lea/Argus?include_prereleases&sort=semver&label=s%C3%BCr%C3%BCm&color=2f80ed)](https://github.com/Ray-lea/Argus/releases)
 [![İndirmeler](https://img.shields.io/github/downloads/Ray-lea/Argus/total?label=indirmeler&color=2ea44f)](https://github.com/Ray-lea/Argus/releases)
@@ -40,7 +40,7 @@
 <p align="center">
   <b>Sponsorlar</b> · <a href="mailto:contact@argustask.com">Sponsor olun</a>
   <br>
-  <a href="https://zhenapi.ai/p/argus" target="_blank" rel="sponsored noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/sponsors/zhenapi-en-dark.svg"><img src="../docs/images/sponsors/zhenapi-en-light.svg" width="332" height="84" alt="ZhenAPI — Real official LLM APIs, clear pricing."></picture></a>
+  <a href="https://zhenapi.ai/p/argus" target="_blank" rel="sponsored noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/sponsors/zhenapi-en-dark.svg"><img src="docs/images/sponsors/zhenapi-en-light.svg" width="332" height="84" alt="ZhenAPI — Real official LLM APIs, clear pricing."></picture></a>
 </p>
 <!-- sponsors:end -->
 
@@ -49,8 +49,8 @@
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../docs/images/screenshot-en-dark.png">
-  <img src="../docs/images/screenshot-en-light.png" alt="Argus İşlemler sayfası; uygulamalar ada göre sıralanmış. Listenin üzerindeki grafikler son bir dakikanın CPU, bellek, disk, ağ ve GPU etkinliğini gösteriyor.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/screenshot-en-dark.png">
+  <img src="docs/images/screenshot-en-light.png" alt="Argus İşlemler sayfası; uygulamalar ada göre sıralanmış. Listenin üzerindeki grafikler son bir dakikanın CPU, bellek, disk, ağ ve GPU etkinliğini gösteriyor.">
 </picture>
 
 <sub>Önizleme görselinde İngilizce arayüz gösterilmektedir.</sub>
@@ -79,19 +79,19 @@ Süreler, boşta çalışan bir bilgisayarda fare tıklamasından (soğuk başla
 
 <table>
 <tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/features/processes-tr-dark.svg"><img src="../docs/images/features/processes-tr-light.svg" width="390" alt="İşlemler sayfası uygulamalar görünümünden işlem ağacına geçiyor; ardından code araması yalnızca Visual Studio Code ve alt işlemlerini bırakıyor"></picture><br><b>İşlemler</b>: uygulamaya, işlem ağacına, listeye veya dağılıma göre göz atın; arayın, sıralayın ve tüm ağacı sonlandırın. Birden fazla işlemi birlikte sonlandırın veya önceliklerini değiştirin, CPU çekirdeklerini seçin, tanıtıcıları, modülleri ve iş parçacıklarını inceleyin. Adın yanındaki işaretler 32 bit, imzasız ve yanıt vermeyen programları ve olası kaynak sızıntılarını gösterir.</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/features/performance-tr-dark.svg"><img src="../docs/images/features/performance-tr-light.svg" width="390" alt="Performans sayfası CPU kullanımını, hızını, sıcaklığını ve gücünü, her P çekirdeği ve E çekirdeği için ayrı grafikle gösteriyor"></picture><br><b>Performans</b>: çekirdek başına CPU yükü, hızı, sıcaklığı ve gücü, ağ trafiği ile bellek, disk (SMART) ve GPU ayrıntıları</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/processes-tr-dark.svg"><img src="docs/images/features/processes-tr-light.svg" width="390" alt="İşlemler sayfası uygulamalar görünümünden işlem ağacına geçiyor; ardından code araması yalnızca Visual Studio Code ve alt işlemlerini bırakıyor"></picture><br><b>İşlemler</b>: uygulamaya, işlem ağacına, listeye veya dağılıma göre göz atın; arayın, sıralayın ve tüm ağacı sonlandırın. Birden fazla işlemi birlikte sonlandırın veya önceliklerini değiştirin, CPU çekirdeklerini seçin, tanıtıcıları, modülleri ve iş parçacıklarını inceleyin. Adın yanındaki işaretler 32 bit, imzasız ve yanıt vermeyen programları ve olası kaynak sızıntılarını gösterir.</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/performance-tr-dark.svg"><img src="docs/images/features/performance-tr-light.svg" width="390" alt="Performans sayfası CPU kullanımını, hızını, sıcaklığını ve gücünü, her P çekirdeği ve E çekirdeği için ayrı grafikle gösteriyor"></picture><br><b>Performans</b>: çekirdek başına CPU yükü, hızı, sıcaklığı ve gücü, ağ trafiği ile bellek, disk (SMART) ve GPU ayrıntıları</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/features/history-tr-dark.svg"><img src="../docs/images/features/history-tr-light.svg" width="390" alt="Geçmiş sayfasında zaman aralığı listesinden 3 gün seçiliyor, ardından grafikteki iki dönem sırayla tıklanıyor ve her birindeki en yoğun işlemler aşağıda listeleniyor"></picture><br><b>Geçmiş</b>: bir zaman aralığı seçin ve grafikteki herhangi bir ana tıklayarak o andaki en yoğun işlemleri görün</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/features/files-tr-dark.svg"><img src="../docs/images/features/files-tr-light.svg" width="390" alt="Bir elektronik tablo pencereye bırakılıyor; açılan iletişim kutusu Excel ve Dosya Gezgini'ni dosyayı kullanıyor olarak listeliyor ve biri sonlandırılıyor"></picture><br><b>Dosya kilitleri</b>: bir dosyayı veya klasörü pencereye bırakarak onu kullanan işlemleri listeleyin</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/history-tr-dark.svg"><img src="docs/images/features/history-tr-light.svg" width="390" alt="Geçmiş sayfasında zaman aralığı listesinden 3 gün seçiliyor, ardından grafikteki iki dönem sırayla tıklanıyor ve her birindeki en yoğun işlemler aşağıda listeleniyor"></picture><br><b>Geçmiş</b>: bir zaman aralığı seçin ve grafikteki herhangi bir ana tıklayarak o andaki en yoğun işlemleri görün</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/files-tr-dark.svg"><img src="docs/images/features/files-tr-light.svg" width="390" alt="Bir elektronik tablo pencereye bırakılıyor; açılan iletişim kutusu Excel ve Dosya Gezgini'ni dosyayı kullanıyor olarak listeliyor ve biri sonlandırılıyor"></picture><br><b>Dosya kilitleri</b>: bir dosyayı veya klasörü pencereye bırakarak onu kullanan işlemleri listeleyin</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/features/rules-tr-dark.svg"><img src="../docs/images/features/rules-tr-light.svg" width="390" alt="HandBrake'e sağ tıklanıyor, önceliği Düşük olarak ayarlanıyor ve ardından Verimlilik modu açılıyor"></picture><br><b>Sağ tık menüsü</b>: öncelik ayarlayın, Verimlilik modunu açın veya her başlangıçta uygulanan bir kural ekleyin</td>
-<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/features/ports-tr-dark.svg"><img src="../docs/images/features/ports-tr-light.svg" width="390" alt="Bağlantılar sayfasında 8080 araması bu bağlantı noktasında dinleyen işlemi ve ona bağlı olan işlemi buluyor ve bağlantı kapatılıyor"></picture><br><b>Bağlantılar ve bağlantı noktaları</b>: bağlantı noktasına göre bağlantıları ve işlemlerini bulun ve kapatın</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/rules-tr-dark.svg"><img src="docs/images/features/rules-tr-light.svg" width="390" alt="HandBrake'e sağ tıklanıyor, önceliği Düşük olarak ayarlanıyor ve ardından Verimlilik modu açılıyor"></picture><br><b>Sağ tık menüsü</b>: öncelik ayarlayın, Verimlilik modunu açın veya her başlangıçta uygulanan bir kural ekleyin</td>
+<td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/ports-tr-dark.svg"><img src="docs/images/features/ports-tr-light.svg" width="390" alt="Bağlantılar sayfasında 8080 araması bu bağlantı noktasında dinleyen işlemi ve ona bağlı olan işlemi buluyor ve bağlantı kapatılıyor"></picture><br><b>Bağlantılar ve bağlantı noktaları</b>: bağlantı noktasına göre bağlantıları ve işlemlerini bulun ve kapatın</td>
 </tr>
 <tr>
-<td colspan="2" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/features/ai-tr-dark.svg"><img src="../docs/images/features/ai-tr-light.svg" width="806" alt="Bir yapay zekâ istemcisi bilgisayarın dün öğleden sonra neden yavaşladığını soruyor ve MCP üzerinden iki Argus aracını çağırdıktan sonra yanıtlıyor; yanında Argus Geçmiş sayfası 15:05–15:20 aralığını işaretliyor ve bu aralıktaki en yoğun işlemleri listeliyor"></picture><br><b>Yapay zekâ erişimi</b>: bu bilgisayardaki yapay zekâ istemcileri MCP aracılığıyla işlemleri, performansı, geçmişi, hizmetleri ve başlangıç öğelerini okuyabilir; salt okunurdur ve varsayılan olarak kapalıdır (<a href="../docs-en/guide/settings/ai-access.md">kılavuz</a>, İngilizce)</td>
+<td colspan="2" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/features/ai-tr-dark.svg"><img src="docs/images/features/ai-tr-light.svg" width="806" alt="Bir yapay zekâ istemcisi bilgisayarın dün öğleden sonra neden yavaşladığını soruyor ve MCP üzerinden iki Argus aracını çağırdıktan sonra yanıtlıyor; yanında Argus Geçmiş sayfası 15:05–15:20 aralığını işaretliyor ve bu aralıktaki en yoğun işlemleri listeliyor"></picture><br><b>Yapay zekâ erişimi</b>: bu bilgisayardaki yapay zekâ istemcileri MCP aracılığıyla işlemleri, performansı, geçmişi, hizmetleri ve başlangıç öğelerini okuyabilir; salt okunurdur ve varsayılan olarak kapalıdır (<a href="../docs-en/guide/settings/ai-access.md">kılavuz</a>, İngilizce)</td>
 </tr>
 </table>
 
@@ -225,7 +225,7 @@ Desteği için [LINUX DO](https://linux.do/) topluluğuna teşekkürler.
 
 <!-- supporters:start · node scripts/supporters.mjs -->
 <p align="center">
-  <a href="https://github.com/bronyaicu" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="../docs/images/supporters/bronyaicu-tr-dark.svg"><img src="../docs/images/supporters/bronyaicu-tr-light.svg" width="720" alt="Proje desteği ve özel teşekkür: bronyaicu"></picture></a>
+  <a href="https://github.com/bronyaicu" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/supporters/bronyaicu-tr-dark.svg"><img src="docs/images/supporters/bronyaicu-tr-light.svg" width="720" alt="Proje desteği ve özel teşekkür: bronyaicu"></picture></a>
 </p>
 <!-- supporters:end -->
 
